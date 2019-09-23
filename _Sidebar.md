@@ -3,6 +3,7 @@
 
 ### How-Tos and Manuals
 [[Using the LCMS]]
+[[Using the Biotage]]
 
 ### Rotas
 [[Solvents]]
