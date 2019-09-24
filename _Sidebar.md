@@ -15,4 +15,6 @@
 ### Group Meetings 
 [[Current Schedule]]
 
+### Chemistry Resources
+[[Useful web resources]]
 
