@@ -1,1 +1,2 @@
 Fun site for exploring chemistry mechanisms via animations: [Chemtube3d](https://www.chemtube3d.com/)
+A useful online resource for general guidance on laboratory Techniques [Not Voodoo](http://chem.chem.rochester.edu/~nvd/)
