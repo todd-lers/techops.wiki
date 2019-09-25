@@ -1,4 +1,8 @@
+**Using the biotage**
 
+Biotage user manual can be found [here.](https://github.com/todd-lers/techops/blob/master/Biotage/416183-C%20Selekt%20User%20Manual.pdf)
+
+Information on Biotage columns can be found [here.](https://github.com/todd-lers/techops/blob/master/Biotage/pps497_-_biotage_sfr_brochure.pdf) 
 
 **Cleaning of test tubes**
 1. Racks should be returned within 24 h of doing your column. Either transfer your tubes to a normal test tube rack (return later) and return the empty Biotage rack or clean the test tubes and return the Biotage rack with clean tubes. 
