@@ -1,4 +1,4 @@
-The SoP stores stock list (sheet 1) and the MyFinance codes for MHT consumables and chemicals can be found (sheet 2) [here.](https://docs.google.com/spreadsheets/d/1tHAEN-7AiHbOAox7VEqo7jfNPbfShzumsx0Yuazv9GM/edit#gid=1741337834)
+The SoP stores stock list (sheet 1) and the MyFinance codes for MHT consumables and chemicals can be found (sheet 2) [here.](https://docs.google.com/spreadsheets/d/1tHAEN-7AiHbOAox7VEqo7jfNPbfShzumsx0Yuazv9GM/edit?usp=sharing)
 
 The MHT consumables and chemicals are everyone's responsibility. If something is about to run out please order some more from stores or from MyFinance.
 
