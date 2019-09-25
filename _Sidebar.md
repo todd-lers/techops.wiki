@@ -1,6 +1,8 @@
 ### General Lab Guidance
 [[Working Safely]]
 
+[[Ordering from Stores and MyFinance]]
+
 ### How-Tos and Manuals
 [[Using the LCMS]]
 
