@@ -2,6 +2,8 @@
 
 A general guide on using the Analytical LCMS in G25 can be found [here](https://github.com/todd-lers/techops/blob/master/LCMS/LCMS-Analytical-Guide.pdf). The guide was prepared by Edwin G. Tse and Paul T. A. King and can be updated by anyone in the group. It serves as a walk through for how to properly use the Analytical LCMS. _This is not a substitute for proper training_. 
 
+A quick introductory slideshow covering proper sample preparation and common courtesy rules can be found [here](https://github.com/todd-lers/techops/blob/master/LCMS/G25%20LCMS.pptx).
+
 ### Using the Preparative LCMS 
 
 The operation of the preparative LCMS is identical to the analytical LCMS, with the addition of a fraction collector. A general guide on using the preparative instrument can be found [here](https://github.com/todd-lers/techops/blob/master/LCMS/Preparative%20LCMS%20Instructions.docx) and was prepared by Edwin G. Tse. _This is not a substitute for proper training_. 
