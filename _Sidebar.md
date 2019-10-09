@@ -3,6 +3,8 @@
 
 [[Ordering from Stores and MyFinance]]
 
+[Chemical Inventory](https://github.com/todd-lers/techops/wiki/Chemical-Inventory)
+
 ### How-Tos and Manuals
 [[Using the LCMS]]
 
