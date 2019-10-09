@@ -1,0 +1,3 @@
+The group uses Quartzy for inventory management and all members should have an account. Members are responsible for adding all chemicals they have ordered to the inventory appropriately. It is important that this should be kept accurate and up to date.
+
+General guidelines for using the inventory system can be found [here](https://github.com/todd-lers/techops/blob/master/Inventory/G25%20Inventory%20guidelines.docx).
