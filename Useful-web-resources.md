@@ -15,3 +15,5 @@ An illustrative guide to using a Schlenk Line by Dr. Andryj Borys [Schlenk Line 
 [Organic Chemistry Portal - Named Reactions](https://www.organic-chemistry.org/namedreactions/)
 
 [Preparation of Cooling Baths](https://chem.libretexts.org/Ancillary_Materials/Demos%2C_Techniques%2C_and_Experiments/General_Lab_Techniques/Cooling_baths)
+
+[Fun old TV episode (Cutting Edge) on the synthesis of natural products](https://www.youtube.com/watch?v=QhzxlcVjJis)
