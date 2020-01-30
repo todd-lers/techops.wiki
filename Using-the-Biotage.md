@@ -1,4 +1,4 @@
-**Using the Biotage Selekt**
+## **Using the Biotage Selekt**
 
 Biotage user manual can be found [here.](https://github.com/todd-lers/techops/blob/master/Biotage/416183-C%20Selekt%20User%20Manual.pdf)
 
