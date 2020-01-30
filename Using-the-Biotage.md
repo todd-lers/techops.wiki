@@ -1,4 +1,4 @@
-**Using the biotage**
+**Using the Biotage Selekt**
 
 Biotage user manual can be found [here.](https://github.com/todd-lers/techops/blob/master/Biotage/416183-C%20Selekt%20User%20Manual.pdf)
 
@@ -12,5 +12,5 @@ We have bought many **Sfär cartridges** of varying sizes. You can reuse these s
 
 There are many methods of **loading** (i.e. liquid and dry) and you would have been sent a guide on this (_speak to Fahima if you haven't_). Once the silica has reached its lifetime (i.e. you start to see gaps between the silica and the frit) you can remove the frit and dispose of the silica. The empty cartridge can then be refilled as required. 
 
-
+**If you need training on the instrument - contact Fahima or Dana.**
 
