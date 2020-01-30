@@ -4,15 +4,6 @@ The lab jobs will be reviewed periodically and updated.
 
 ### G25 General lab guidance 
 
-**Reagent management** 
-
-It is essential to manage reagents correctly to not adversely affect your chemistry or that of others. 
-
-All new compounds should be added onto **Quartzy** immediately and assigned a suitable sub-location. **If you don't have access to Quartzy please contact _Fahima_ or _Dana_.** All empty reagent bottles should be removed from the inventory before disposal. Empty bottles, or reagents that have been deemed unusable should be labelled as such, removed from the database and disposed of. – **This is the responsibility of everyone in the lab**.
-
-As a lab we will carry out an annual stock take (likely in December) to ensure that the inventory is up to date. It’s the responsibility of those assigned to managing the inventory to coordinate this and advise group members on appropriate locations for chemicals. _This needs to be in line with what’s expected by UCL and the UK in general._
-
-
 **Waste Disposal**
 In general, small amounts of waste (acetone washings, used silica, sharps etc.) can be contained and stored in individual fumehoods and then transferred to the dedicated storage area. However, for particularly hazardous waste, you may need to quench these if appropriate and move them to the final storage area and arrange for their disposal. 
 * **Solvent waste**– Waste should be separated into chlorinated or hydrocarbon (non-chlorinated) and transferred to 10 L plastic drums which are stored in the waste fumehood. Drums can be collected from stores, and it is our responsibility to clearly label these with the type of waste (non-chlorinated or chlorinated) and the lab number (i.e. G25). Once full, these will need to be taken outside to the storage facility, ready for collection. **DO NOT TOTALLY FILL** waste containers as the contents can potentially expand when warmed. This presents a danger to us and those collecting the waste. **It is not one individual’s responsibility to collect waste drums from stores. Take initiative and collect more if needed.**
