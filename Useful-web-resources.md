@@ -4,6 +4,8 @@ A useful online resource for general guidance on laboratory techniques [Not Vood
 
 An illustrative guide to using a Schlenk Line by Dr. Andryj Borys [Schlenk Line Survival Guide](https://schlenklinesurvivalguide.com/)
 
+[Organic chemistry lecture notes](http://www.oxfordsynthesiscdt.ox.ac.uk/programme/taught-course/modules.html) developed for the SBM CDT by academics from Oxford Chemistry and their industrial partners which are free to download. 
+
 [Reaxys](https://www.reaxys.com/#/search/quick)
 
 [IUPAC Gold Book](http://goldbook.iupac.org/)
