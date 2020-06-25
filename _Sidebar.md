@@ -5,6 +5,8 @@
 
 [Chemical Inventory](https://github.com/todd-lers/techops/wiki/Chemical-Inventory)
 
+[[Troubleshooting]]
+
 ### How-Tos and Manuals
 [[Using the LCMS]]
 
