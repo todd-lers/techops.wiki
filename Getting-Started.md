@@ -4,7 +4,7 @@ The [onboarding folder](https://github.com/todd-lers/techops/tree/master/Onboard
 * Contact list
 * Out of hours permission form
 
-Style guides
+**Style guides**
 
 [Reaction numbering](https://openwetware.org/wiki/Todd:Guidelines#Reaction_Numbering)
 
