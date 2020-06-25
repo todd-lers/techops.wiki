@@ -1,4 +1,6 @@
 ### General Lab Guidance
+[[Getting Started]]
+
 [[Working Safely]]
 
 [[Ordering from Stores and MyFinance]]
